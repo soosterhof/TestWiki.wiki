@@ -12,10 +12,7 @@
 | 7. | The Witcher 3 | blabla
 
 
-## 1. Elden Ring
 
-![1.png
-](https://github.com/soosterhof/TestWiki/blob/main/pictures/1.png)
 
 
 
