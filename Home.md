@@ -7,9 +7,9 @@
 | 1. | Elden Ring |  blabla
 | 2. | Red Dead Redemption 2| blabla       
 | 3. | placeholder | blabla
-| 4. |  | blabla
-| 5. | The Witcher 3 | blabla
+| 5. |  | blabla
 | 6. | The Witcher 3 | blabla
+| 7. | The Witcher 3 | blabla
 
 
 ## Projektbeskrivning
