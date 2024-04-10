@@ -1,11 +1,19 @@
-# TestWiki 
+# Topp 10 spel som jag har spelat 
 
-## Roller
+## Top 10 lista
 
-| Namn | Roll        
+|  Placering | Namn |  Genre       
 | ------------- |-------------
-| Sophia Oosterhof | Utvecklare 
-| Alexander |  Utvecklare     
-| Sara| Utvecklare
+| 1. | Elden Ring |  blabla
+| 2. | Red Dead Redemption 2| blabla       
+| 3. | The Witcher 3 | blabla
+| 3. | The Witcher 3 | blabla
+| 3. | The Witcher 3 | blabla
+| 3. | The Witcher 3 | blabla
+
+
+## Projektbeskrivning
+
+
 
 
