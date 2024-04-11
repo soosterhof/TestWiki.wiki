@@ -1,1 +1,1 @@
-Lägga till massa olika texter och 'kod' tex. **VIKTIGT***
+Lägga till massa olika texter och ´kod´ tex. **VIKTIGT***
